@@ -34,3 +34,12 @@ No additional setup or dependencies are required.
 ## Credits
 
 This project was created using Cursor as a vibe coding tool. Cursor was mainly used to generate and improve code, while some parts were manually adjusted during development.
+## Docker Usage
+
+This project is a static web application built with HTML, CSS, and JavaScript.
+It is dockerized using Nginx.
+
+### Build the Docker Image
+
+```bash
+docker build -t quiz-app .
